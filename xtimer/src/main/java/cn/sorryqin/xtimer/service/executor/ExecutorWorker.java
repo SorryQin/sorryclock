@@ -108,6 +108,7 @@ public class ExecutorWorker {
                 log.error("不支持的httpMethod");
                 break;
         }
+        StringBuffer sb = new StringBuffer();
         HttpStatus statusCode = resp.getStatusCode();
         if (!statusCode.is2xxSuccessful()){
             log.error("http 回调失败："+resp);

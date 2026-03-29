@@ -6,8 +6,10 @@ import cn.sorryqin.xtimer.enums.TaskStatus;
 import cn.sorryqin.xtimer.enums.TimerStatus;
 import cn.sorryqin.xtimer.exception.BusinessException;
 import cn.sorryqin.xtimer.mapper.TaskMapper;
+import cn.sorryqin.xtimer.mapper.TimerMapper;
 import cn.sorryqin.xtimer.model.TaskModel;
 import cn.sorryqin.xtimer.model.TimerModel;
+import cn.sorryqin.common.redis.ReentrantDistributeLock;
 import cn.sorryqin.xtimer.redis.TaskCache;
 import cn.sorryqin.xtimer.utils.TimerUtils;
 import org.quartz.CronExpression;
@@ -28,7 +30,13 @@ public class MigrateManagerImpl implements MigratorManager{
     private static final Logger log = LoggerFactory.getLogger(MigrateManagerImpl.class);
 
     @Autowired
+    private TimerMapper timerMapper;
+
+    @Autowired
     private TaskMapper taskMapper;
+
+    @Autowired
+    ReentrantDistributeLock reentrantDistributeLock;
 
     @Autowired
     private MigratorAppConf migratorAppConf;
