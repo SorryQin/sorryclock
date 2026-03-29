@@ -84,7 +84,7 @@ public final class RedisBase {
 
     /// --后面方法-暂未掌握使用场景--------------
 
-    public Set<String> keys(String keys, String name) {
+    public Set<String> keys(String keys) {
         try {
             return redisTemplate.keys(keys);
         } catch (Exception e) {

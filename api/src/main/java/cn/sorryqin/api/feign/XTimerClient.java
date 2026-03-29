@@ -1,6 +1,5 @@
 package cn.sorryqin.api.feign;
 
-
 import cn.sorryqin.api.dto.xtimer.TimerDTO;
 import cn.sorryqin.api.feign.interceptor.ContextFeignInterceptor;
 import org.springframework.cloud.openfeign.FeignClient;

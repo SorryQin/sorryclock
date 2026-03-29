@@ -1,7 +1,6 @@
 package cn.sorryqin.xtimer.exception;
 
 import cn.sorryqin.common.model.ResponseEntity;
-import cn.sorryqin.xtimer.exception.BusinessException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.web.bind.annotation.ExceptionHandler;

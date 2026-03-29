@@ -1,7 +1,6 @@
 package cn.sorryqin.xtimer.service.trigger;
 
 import cn.sorryqin.xtimer.common.conf.TriggerAppConf;
-import cn.sorryqin.xtimer.exception.BusinessException;
 import cn.sorryqin.xtimer.mapper.TaskMapper;
 import cn.sorryqin.xtimer.redis.TaskCache;
 import org.slf4j.Logger;
